@@ -1,0 +1,7 @@
+{
+  "name": "FichaPro - Registro de Jornada Legal España",
+  "description": "Herramienta de cumplimiento legal y prototipo de registro de jornada laboral según el Art. 34.9 del Estatuto de los Trabajadores en España, con asistente legal IA.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
